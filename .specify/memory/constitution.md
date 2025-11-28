@@ -9,9 +9,10 @@ To create a high-quality, AI-native technical textbook for the **"Physical AI & 
 3.  **Code Generation/Development:** Spec-Kit Plus (Panaversity) using the **Claude Code Agent**
 4.  **RAG Chatbot Frontend:** Embedded within Docusaurus (React/JavaScript)
 5.  **RAG Chatbot Backend:** FastAPI
-6.  **Database (Vector):** Qdrant Cloud Free Tier
-7.  **Database (Relational/User Data):** Neon Serverless Postgres
-8.  **Authentication:** Better-Auth.com
+6.  **LLM/RAG Framework:** OpenAI Agents/ChatKit SDKs (primary tool for RAG and LLM calls)
+7.  **Database (Vector):** Qdrant Cloud Free Tier
+8.  **Database (Relational/User Data):** Neon Serverless Postgres
+9.  **Authentication:** Better-Auth.com
 
 ## 3. Mandatory Deliverables (100 Points)
 
