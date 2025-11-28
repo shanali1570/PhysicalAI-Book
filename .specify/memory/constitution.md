@@ -1,55 +1,47 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Panaversity Physical AI Textbook Project Constitution
 
-## Core Principles
+## 1. Project Goal
+To create a high-quality, AI-native technical textbook for the **"Physical AI & Humanoid Robotics"** course, complete with advanced AI features. The content must be structured exactly according to the provided "Course Details" (Modules and Weekly Breakdown).
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 2. Core Technology Stack
+1.  **Book Framework:** Docusaurus
+2.  **Deployment:** GitHub Pages
+3.  **Code Generation/Development:** Spec-Kit Plus (Panaversity) using the **Claude Code Agent**
+4.  **RAG Chatbot Frontend:** Embedded within Docusaurus (React/JavaScript)
+5.  **RAG Chatbot Backend:** FastAPI
+6.  **Database (Vector):** Qdrant Cloud Free Tier
+7.  **Database (Relational/User Data):** Neon Serverless Postgres
+8.  **Authentication:** Better-Auth.com
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## 3. Mandatory Deliverables (100 Points)
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+1.  **Book Content:** All chapters, modules, and weekly topics for the "Physical AI & Humanoid Robotics" course must be fully written, detailed, and structured in Docusaurus markdown format.
+2.  **Deployment Pipeline:** A complete GitHub Actions workflow for building the Docusaurus site and deploying it to GitHub Pages.
+3.  **RAG Chatbot System:**
+    * **Functionality:** The chatbot must use RAG to answer questions based *only* on the book's content.
+    * **Contextual RAG:** It must support answering questions based on text **selected** by the user on the page.
+    * **Data Pipeline:** Implement a script to ingest the book's Docusaurus markdown content into Qdrant/Neon databases.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## 4. Bonus Deliverables (High Priority)
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+The agent must plan and implement the following to achieve maximum bonus points:
 
-### [PRINCIPLE_6_NAME]
+1.  **Reusable Intelligence (50 Bonus Points):** Create and utilize at least **two** Claude Code Subagents or Agent Skills to handle complex, repetitive tasks, such as:
+    * *Skill 1:* `HardwareSpecAnalyzer` (for analyzing and updating the Hardware Requirements section).
+    * *Skill 2:* `TechnicalContentFormatter` (for ensuring all code blocks, tables, and references adhere to Docusaurus best practices).
+2.  **Authentication (50 Bonus Points):**
+    * Implement **Signup and Signin** using **Better-Auth.com**.
+    * The **Signup** process must include custom fields to ask users about their **software and hardware background**. This data must be stored in the **Neon Serverless Postgres** database.
+3.  **Content Personalization (50 Bonus Points):**
+    * For logged-in users, add a **"Personalize Content"** button at the start of each chapter.
+    * This feature will use the user's stored **background information** (from Neon) to dynamically tailor or elaborate on the content (e.g., if the user has a strong C++ background, the AI can add a C++ perspective to a Python ROS 2 topic).
+4.  **Urdu Translation (50 Bonus Points):**
+    * For logged-in users, add a **"Translate to Urdu"** button at the start of each chapter.
+    * This button must dynamically translate the current chapter's content into **Urdu** on the fly.
 
+## 5. Course Content Constraint
 
-[PRINCIPLE__DESCRIPTION]
+The book structure and content must strictly follow the provided course details:
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
-
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+* **Modules:** 4 Modules (Robotic Nervous System, Digital Twin, AI-Robot Brain, VLA).
+* **Weekly Breakdown:** 13 Weeks, covering all listed topics in each week.
