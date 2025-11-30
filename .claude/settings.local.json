@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command:*)",
+      "Bash(git checkout:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebSearch",
+      "Bash(git rev-parse:*)",
+      "Bash(npx create-docusaurus@latest:*)",
+      "Bash(pip install:*)",
+      "SlashCommand(/sp.git.commit_pr:*)",
+      "Bash(if exist \"C:/Users/Kamran Tech/Desktop/PhysicalAI-Book/PhysicalAI-Book/specs/001-textbook-spec/checklists\" echo \"exists\" else echo \"does not exist\")",
+      "Bash(powershell.exe:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
